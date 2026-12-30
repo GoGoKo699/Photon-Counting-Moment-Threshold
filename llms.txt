@@ -1,0 +1,10 @@
+# How many photon-count moments reveal nonclassical light?
+
+> With n=2^m ≥32 and √n mean photons, degree four is the minimum photon-count moment order excluding all coherent-state mixtures for the Walsh pairing at any positive uniform transmission.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — At what degree does a classical model fail?
+- [Learning route](learning/README.md) — Which moments survive thinning?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
