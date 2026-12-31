@@ -8,3 +8,8 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+## Increasing the brightness with a collective fourth moment
+
+- [Argument and assumptions](science/walsh-contrast.md) — Combining many pair correlations in one Walsh eigenvector extends the fourth-moment separation from total mean √n to order n^(3/4), while every moment through degree three still has a classical realization.
+- [Finite example](verification/check_walsh_contrast.py) — Finite Wick evaluation at positive transmission supports the population-moment comparison only. A finite-shot guarantee with unrestricted intensity tails is a separate problem.

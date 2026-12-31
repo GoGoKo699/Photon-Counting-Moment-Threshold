@@ -19,6 +19,12 @@ Read the [proof and references](science/result.md) or follow the [30 learning mi
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Increasing the brightness with a collective fourth moment
+
+Combining many pair correlations in one Walsh eigenvector extends the fourth-moment separation from total mean √n to order n^(3/4), while every moment through degree three still has a classical realization.
+
+[Proof and scope](science/walsh-contrast.md) · [Reproduce the calculation](verification/README.md#walsh-contrast)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
