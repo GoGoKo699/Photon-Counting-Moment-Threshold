@@ -79,3 +79,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 **M30** · Reproduce the full Wick enumeration and distinguish the two witness guarantees.
 
 [Return to the result](../README.md)
+
+## Increasing the brightness with a collective fourth moment
+
+Project two coordinate vectors into the negative Walsh eigenspace. How can you cancel their constant coordinate while retaining the negative eigenvalue?
+
+[Starting result](../science/result.md) · [Solution](../science/walsh-contrast.md) · [Finite example](../verification/check_walsh_contrast.py)

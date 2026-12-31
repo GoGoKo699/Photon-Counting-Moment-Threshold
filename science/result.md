@@ -146,3 +146,7 @@ By Hoeffding's inequality, thresholding the empirical mean at $`-1/(2000n)`$ mak
 The network parameters differ from the [large-scale sampling experiment](https://arxiv.org/abs/2508.09092). This analysis makes no inference about a particular apparatus. Nor does it imply that the state is hard to simulate using methods such as [classical loop sampling](https://github.com/GoGoKo699/Gaussian-Loop-Sampling).
 
 The [standard-library check](../verification/check.py) enumerates all Gaussian pairings with their label multiplicities, compares them with the explicit intensity law and evaluates the fourth-order observable. The derivation assumes ideal number resolution, uniform vacuum loss and no dark counts.
+
+## Increasing the brightness with a collective fourth moment
+
+Combining many pair correlations in one Walsh eigenvector extends the fourth-moment separation from total mean √n to order n^(3/4), while every moment through degree three still has a classical realization. See the [derivation and assumptions](walsh-contrast.md).
